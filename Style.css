@@ -103,6 +103,11 @@ h2 em{
   color: var(--burgundy-soft);
 }
 
+.hero h1 em {
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
 /* WELCOME SECTION */
 
 .hero {
@@ -151,14 +156,15 @@ h2 em{
   align-items: center;
   justify-content: center;
   gap: 15px;
-  font: 500 clamp(26px,3vw,38px) var(--serif);
+  font: 400 clamp(26px,3vw,38px) var(--script);
+  font-weight: 400;
   letter-spacing: -.025em;
   margin: 12px 0 25px;
 }
 
 .couple-names i,
 .closing-signoff i {
-  font: 400 .7em var(--serif);
+  font: 400 .7em var(--script);
 }
 
 /* BUTTON */
@@ -400,13 +406,14 @@ h2 em{
   gap: .15em .4em;
   margin: 18px 0 22px;
   color: var(--burgundy);
-  font: 600 clamp(36px,4.6vw,54px)/1.2 var(--serif);
+  font: 400 clamp(36px,4.6vw,54px)/1.2 var(--script);
+  font-weight: 400;
   letter-spacing: -.03em;
 }
 
 #invitation .invitation-couple-names i {
   color: var(--burgundy-soft);
-  font: 400 .65em var(--serif);
+  font: 400 .65em var(--script);
 }
 
 .invitation-heading > p:not(.eyebrow) {
@@ -658,6 +665,8 @@ h2 em{
 .details-panel h2 {
   margin: 8px 0 25px;
   font-size: clamp(28px,3.2vw,40px);
+  font-family: var(--script);
+  font-weight: 400;
   overflow-wrap: anywhere;
 }
 
@@ -805,7 +814,8 @@ h2 em{
 }
 
 .closing-signoff strong {
-  font: 500 30px/1.35 var(--serif);
+  font: 400 30px/1.35 var(--script);
+  font-weight: 400;
   letter-spacing: -.02em;
 }
 
@@ -1325,8 +1335,8 @@ body.invitation-open {
   gap: clamp(4px,.75vw,10px);
   margin: 18px 0 23px;
   color: var(--burgundy);
-  font-size: clamp(18px,2.9vw,38px);
-  font-weight: 600;
+  font-size: clamp(24px,4vw,54px);
+  font-weight: 400;
   white-space: nowrap;
 }
 
