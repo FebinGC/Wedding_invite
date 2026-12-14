@@ -1335,7 +1335,7 @@ body.invitation-open {
   gap: clamp(4px,.75vw,10px);
   margin: 18px 0 23px;
   color: var(--burgundy);
-  font-size: clamp(24px,4vw,54px);
+  font-size: clamp(30px,5vw,64px);
   font-weight: 400;
   white-space: nowrap;
 }
@@ -2220,6 +2220,10 @@ img {
 }
 
 @media (max-width: 760px) {
+  .couple-names {
+    font-size: clamp(22px,7vw,34px);
+  }
+
   .cover-flower {
     width: min(44vw, 240px);
   }
