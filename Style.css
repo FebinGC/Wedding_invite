@@ -821,12 +821,12 @@ h2 em{
 
 .heart-mark {
   color: var(--burgundy-soft);
+  align-self: center;
 }
 
 .heart-mark .ui-icon {
   width: 16px;
   height: 16px;
-  margin-sleft: 200px;
 }
 
 
