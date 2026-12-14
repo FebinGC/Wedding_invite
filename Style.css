@@ -2269,6 +2269,7 @@ img {
   .couple-names {
     flex-wrap: wrap;
     white-space: normal;
+    font-size: clamp(30px, 9.5vw, 36px);
   }
 }
 
