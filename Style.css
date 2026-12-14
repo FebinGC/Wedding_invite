@@ -827,8 +827,7 @@ h2 em{
   width: 16px;
   height: 16px;
 }
-.heart-mark name {
-  margin left: 100px;
+  margin-sleft: 200px;
 }
 
 .back-top {
